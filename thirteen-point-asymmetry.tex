@@ -1,0 +1,722 @@
+\documentclass[11pt]{article}
+% Omit build timestamps, trailer identifiers, and engine-specific source metadata.
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\relax\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\relax\fi
+\usepackage[letterpaper,margin=0.93in]{geometry}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,array,graphicx}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Tri}{T}
+\newcommand{\Sym}{D_3}
+\newcommand{\Hull}{\operatorname{conv}}
+\newcommand{\area}{\operatorname{area}}
+\newcommand{\stab}{\operatorname{Stab}}
+\newcommand{\bbF}{\mathbb F}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\diag}{\operatorname{diag}}
+\setlength{\emergencystretch}{1.4em}
+
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{\z@}%
+  {-3.5ex \@plus -1ex \@minus -.2ex}{2.3ex \@plus .2ex}%
+  {\centering\normalfont\Large\bfseries}}
+\makeatother
+\newcommand{\D}{\mathcal D}
+\newcommand{\T}{\mathcal T}
+\newcommand{\Q}{\mathbb Q}
+\hypersetup{pdftitle={Every maximizing thirteen-point Heilbronn configuration in an equilateral triangle is asymmetric}}
+\title{Every maximizing thirteen-point Heilbronn configuration in an equilateral triangle is asymmetric}
+\author{}
+\date{}
+\begin{document}
+\maketitle\vspace{-2.7em}
+
+\begin{abstract}
+Among thirteen points in a unit-area equilateral triangle, consider a
+configuration maximizing the smallest area of a triangle formed by three
+of its points. We prove that its Euclidean isometry group is trivial.
+Every configuration with a nonidentity isometry has minimum area strictly
+below $0.0265565$, whereas an explicit rational configuration exceeds this
+threshold. The proof allows reflection axes and rotation centers anywhere
+in the plane. It determines the sharp values for a container median and
+for threefold rotation and uses two integer interval computations for
+reflections about an arbitrary line. The unrestricted extremal value
+remains open.
+\end{abstract}
+
+\section{Must a maximizing configuration be asymmetric?}
+Let $T$ be a unit-area equilateral triangle with centroid $o$. For
+$P\subset T$ with $|P|=13$, put
+\[
+m(P)=\min_{\{a,b,c\}\subset P}\area(abc).
+\]
+We use barycentric coordinates $(\alpha,\beta,\gamma)$ in $T$.
+The absolute determinant of two differences in $(\alpha,\beta)$ equals
+the area in this normalization. Cantrell's 2007 construction has a
+container median as a mirror \cite{CF}, while Stead's thirteen-point
+record has trivial symmetry \cite{Stead}. A different
+configuration might attain a higher value, or the same value with a
+different set of tight triangles. Can a symmetric competitor attain the
+unrestricted maximum? A reflection of $P$ may move $T$, so all reflection
+lines in the plane must be considered.
+
+The choice of thirteen gives a concrete reduction. A reflected set with
+positive minimum area has one point on its axis and six reflected pairs.
+A rotation can have only order three or thirteen. These orbit counts
+reduce continuous families of competitors to tractable cases, and the
+published configuration supplies a numerical target for excluding them.
+Let $U=53113/2000000=0.0265565$. We work in the equilateral metric.
+For the comparison, truncate the two barycentric coordinates of Stead's
+thirteen-point construction \cite{Stead} downwards at nine decimal places,
+using the refined coordinate file in the rotation supplement. The least of
+the 286 absolute determinants
+is $26556528466255127/10^{18}>U$. The supplement lists the 13 integer
+pairs and verifies this fraction without floating-point arithmetic.
+A global maximizer exists by compactness of $T^{13}$ and continuity of
+the minimum of finitely many areas. The positive witness guarantees
+distinct sites in every maximizer.
+
+\begin{theorem}\label{nonsymmetric}
+Every thirteen-point set in a unit-area equilateral triangle with a
+nonidentity Euclidean symmetry has minimum area strictly below $U$.
+In particular every unrestricted thirteen-point maximizer has trivial
+Euclidean isometry group.
+\end{theorem}
+The truncated witness alone separates the optimum from every symmetric
+layout by more than $2.8466\times10^{-8}$ in normalized area. The
+constant $U$ is a comparison threshold. The exact maximum over freely
+placed mirrors remains open.
+
+
+Proposition~\ref{rotation-orders} handles all possible rotation centers.
+Theorem~\ref{mirror13} determines the optimum for a container median.
+Section~\ref{oblique} allows the axis both to move and to turn.
+Computer-assisted triangular upper bounds using subdivisions were developed
+by De Comit\'e and Delahaye \cite{Dec}. Minimum enclosing triangles
+appear in earlier Heilbronn certificates \cite{SM,H9}, and symmetry-restricted
+starts appear in numerical searches \cite{SS}.
+
+\section{Rotation about an arbitrary center}
+\begin{proposition}\label{rotation-orders}
+If $m(P)>0$ and a nonidentity rotation preserves $P$, its order is three or
+thirteen. Every such $P$ has $m(P)<0.02457$.
+\end{proposition}
+\begin{proof}
+A rotation preserving a finite noncollinear set has finite order $q>1$.
+Its off-center orbits have $q$ points. If its center is absent, $q$ divides
+13, so $q=13$. If its center is present, $q$ divides 12. An even $q$
+would put the center and an antipodal pair on one line. The only remaining
+divisor greater than one is three.
+
+For $q=13$ the orbit is a regular polygon. The triangle on three consecutive
+vertices has area $4\sin^2(\pi/13)/13$ times the polygon area, as follows by
+dividing the area of that ear by the sum of the thirteen isosceles central
+triangles. The polygon lies in $T$, so $m(P)<4\pi^2/13^3<0.019$.
+
+For $q=3$, let $c$ be the rotation center, $\rho$ the inradius of $T$ and
+$u_1,u_2,u_3$ its unit outward normals. The three supports
+$\max_{p\in P}\langle p-c,u_i\rangle$ are equal to a common $b$.
+Containment gives $b+\langle c-o,u_i\rangle\le\rho$. Since $\sum_i u_i=0$,
+we have $b\le\rho$, so translating $c$ to $o$ preserves feasibility and
+all triangle areas. Theorem~\ref{thm} in Appendix~\ref{cyclic-appendix}
+gives the sharp threefold maximum $0.02456425949165\ldots$.
+\end{proof}
+\section{Ordered mirror orbits and the thirteen-point maximum}
+\begin{proposition}\label{normal}
+For an optimum in the class invariant under one mirror, some orbit
+meets the base opposite the fixed apex. On the other two sides the
+contact heights bracket half the height, in the following coordinates.
+Take a barycentric pair $(x,y)$ interchanged by the reflection, put
+$s=x+y$ and $d=|x-y|$. Thus $0\le d\le s\le1$. The contact condition is
+\[
+        \min_{d_i=s_i} s_i\le 1/2\le\max_{d_i=s_i}s_i .
+\]
+Together with $\max s_i=1$, it is necessary and sufficient for a layout
+to admit no improvement by a positive axial and transverse rescaling
+and axial translation.
+\end{proposition}
+\begin{proof}
+If $\max s_i<1$, dilation about the apex improves the area. After an
+axial translation bringing the maximum to one, a positive mirror-preserving
+rescaling has $s'=1-a(1-s), d'=b d$. Its area factor is $ab$ and
+it is feasible precisely when $a(1-s_i)+b d_i\le1$ for every orbit.
+The concave function $\log a+\log b$ is maximized at $(1,1)$ exactly
+when its gradient $(1,1)$ lies in the cone of the active normals
+$(1-s_i,s_i)$. This follows either by the tangent-plane inequality or
+by strict separation in the opposite case. The nonnegative multipliers
+then sum to two and have weighted mean height $1/2$. This proves the
+criterion, including contact at an endpoint. Translating towards the base
+only relaxes $d'\le s'$, so this normalization loses no better rescaling.
+
+\end{proof}
+
+\begin{proposition}\label{ordered}
+For any mirror-invariant set, order its orbits by height $s=x+y$ and
+write the transverse offsets as $d=|x-y|$. A pair orbit contributes the
+two coordinates $(s,\pm d)$ and an axial singleton contributes $(s,0)$.
+To test a proposed normalized area $t>0$ the following constraints suffice,
+together with $0\le d_i\le s_i\le1$:
+\begin{enumerate}
+\item For $i\ne j$ with $i$ a pair, $d_i|s_i-s_j|\ge t$.
+\item For $i<j<k$ put $A=d_i(s_k-s_j)$, $B=d_j(s_k-s_i)$ and
+$C=d_k(s_j-s_i)$. Each of $|A+B-C|$, $|A-B+C|$, $|-A+B+C|$ is at least
+$2t$. For an axial index it suffices to test the absolute difference of
+the two remaining terms.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+In the $(s,d)$ coordinates the area normalized by the original triangle is
+one half the absolute two-by-two determinant of differences. Using both
+points of one mirror pair gives the first constraint. For three distinct
+orbits, expansion in the signed offsets gives $\pm A\pm B\pm C$. Every
+required sign combination occurs, up to reversal, even when one term is
+zero. The all-positive sum dominates the other absolute values. These
+possibilities account for all triples, including triples with two axial
+singletons, for which the same tests coincide.
+\end{proof}
+
+\begin{theorem}\label{mirror13}
+The thirteen-point optimum for a specified container median is an algebraic number of
+degree $32$, equal to $0.0260582527241534886\ldots$. Its minimal
+polynomial has exactly one root between $0.02605825272415$ and
+$0.02605825272416$. The maximizing
+layout is unique up to the symmetries of $T$.
+\end{theorem}
+\noindent
+Cantrell's June 2007 construction is credited in Friedman's archived
+table \cite{CF}. All thirteen marked sites in the surviving diagram of
+that entry lie within one pixel, in each coordinate, of the maximizing
+layout certified here after scaling to the printed container. We credit
+the construction to Cantrell. The degree, the upper bound over the
+entire median class and uniqueness are the assertions established below.
+\begin{proof}
+A median-invariant set of thirteen points with positive minimum area has one axial point and six
+pairs. Order their seven heights strictly increasingly, indexed from zero.
+Normalize using Proposition~\ref{normal}: $s_6=1$; there are contacts
+$d_l=s_l$, $d_h=s_h$ with $s_l\le1/2\le s_h$. The choice $l=h$ forces the
+mid-height. Enumerate the axial index and $0\le l\le h\le6$. The high
+contact cannot be axial, an axial low contact must be at index zero, and
+$l=6$ is impossible. This leaves 147 closed charts, with equality faces
+included. The sole surviving chart has axial index four, $l=0$ and $h=3$.
+
+The exact global verifier bisects the longest independent height or offset
+interval using integer endpoints with denominator $2^{21}$. The cutoff is
+$t_0=104233/4000000$. Pair constraints bound consecutive gaps below by
+$t_0/d_i^{\rm upper}$ and bound offsets below using the largest possible
+gap. For each of the three signed expressions of Proposition~\ref{ordered},
+obtain an upper bound $U$ by setting each offset to its favourable endpoint
+(all the height differences are nonnegative), then maximizing the remaining
+linear function over the height intervals. Apply this also to its negative.
+If both bounds are below $2t_0$, discard the box. If one sign is forced,
+an endpoint of a variable with slope magnitude at least $c>0$ may move
+away from its favourable endpoint by at most $(U-2t_0)/c$; for an offset
+use the lower bound on the relevant height difference. All relaxations
+round outwards. Every step bounds real points in the box; the grid
+represents interval endpoints only. The run visited $24{,}051{,}943$
+nodes, discarded every box outside the accepted local region, and sent
+$1{,}142$ boxes wholly contained in that region to the local proof.
+A second verifier uses a decimal grid of denominator $10^7$, three-way
+subdivision and clipping from affine upper bounds between box endpoints.
+It covers the same 147 charts in $16{,}252{,}989$ regions, with 992 local
+regions and none unresolved.
+
+For the local certificate put $d_0=s_0,d_3=s_3,d_4=0,s_6=1$ and order
+the ten independent coordinates as
+$(s_0,s_1,s_2,s_3,s_4,s_5,d_1,d_2,d_5,d_6)$. The local box has radius
+$0.000018$ in the maximum norm about
+\[
+\begin{split}
+(&.16381821,.38804328,.68186379,.79876975,.89229063,\\[-2pt]
+ &.92381738,.29077000,.22469591,.82654410,.36268359).
+\end{split}
+\]
+To specify the equations without sign conventions, evaluate the areas
+at this rational center. Select the distinct signed area polynomials
+(positive at the center) within $10^{-7}$ of $t_0$, identifying identical
+polynomials. There are eleven. Set each equal to $t$. The supplement
+lists all eleven equations and their vertex triples. The independent
+variables and $t$ have a common zero in a rational cube of radius
+$10^{-42}$ about the supplied rational center from Newton iteration.
+The exact bounds on the residual and the derivative of the Newton map
+prove contraction on this small cube. All other areas strictly exceed
+the root, and it belongs to the indicated face. The last row of the
+inverse averaged Jacobian on the larger box is strictly negative,
+by the componentwise Neumann estimate described in Appendix~\ref{cyclic-appendix}. Every component is below $-0.0215$. Feasibility
+therefore forces $t\le t^*$, and equality fixes all the coordinates.
+The nonsingular rational polynomial system isolates its algebraic solution
+uniquely. These checks also prove attainment and uniqueness on the
+normalized chart.
+
+For the degree calculation, take $H_i=(s_i-s_0)/(1-s_0)$ and $V_i=d_i/s_0$.
+Write $b=H_2$, $q=V_6$, $m=1-b$. The eleven contacts give
+\[
+ (H_i)=(0,a,b,c,e,f,1),\qquad
+ (V_i)=(1,u,bq,v,0,w,q).
+\]
+They determine $e=(2b+m/q)/(1+b)$ and the following three consecutive
+linear systems, each with two unknowns:
+\[
+\begin{aligned}
+ (bq-1)a-bu&=-1,              & bqa+(e-b)u&=bqe-m,\\
+ (1-u)f+aw&=m+a,              & (bq+u)f+(a-b)w&=a(bq+u)+(b-a)u-m,\\
+ wc+(f-e)v&=ew-m,             & qc+(1-e)v&=eq+m .
+\end{aligned}
+\]
+Two conditions remain, $2w(f-e)=m$ and
+$(c-a)(w-u)-(f-a)(v-u)=-m$. Their reduced numerator factors on the
+certified branch have bidegrees $(14,12)$ and $(16,15)$ in $(b,q)$.
+The resultant in $q$ has degree $302$ in $b$ and the indicated root
+selects a degree-$32$ irreducible factor. The linear subresultant
+recovers $q$ in the field of $b$. The original area is
+$mc(v-1)/(2(v-1+c)^2)$ since $s_0=c/(v-1+c)$. Its characteristic
+polynomial in that field gives an irreducible factor of degree $32$.
+The elimination certificate checks the denominators and isolates its root
+in the stated interval. The 33 integer coefficients and a power-basis
+representation of the area are supplied in
+\texttt{mirror-polynomial-exact.json}.
+A separate check in the integer power basis of $52b$ verifies the
+polynomial identity and all eleven contact equations, then places the
+selected real embedding inside the certified local box.
+
+An independent implementation starting from all 286 determinants
+reconstructs the gradients and Hessians by exact finite differences. It
+recovers 146 distinct area constraints, the same eleven contacts, and a
+lower bound of $0.00021004$ on the inactive slack in the small cube.
+
+\end{proof}
+
+\begin{proposition}[An intrinsic mirror at an angle]\label{angle}
+Let a convex container admit a reflection $S$, and let $M_n(S)$ be the
+optimal minimum area for $n$ points invariant under $S$. If a feasible
+point set $P$ admits a reflection $F$ whose line makes an acute or zero
+angle $\delta$ with the line of $S$, then
+\[
+                  m(P)\cos^2\delta\le M_n(S).
+\]
+No restriction on the separation of parallel lines is necessary. In a
+thirteen-point maximizer in $T$, any intrinsic mirror would have to make
+an angle of at least $7.87^\circ$ with its nearest container median.
+\end{proposition}
+\begin{proof}
+For each $p\in P$ take the midpoint $A(p)=(p+SF(p))/2$. The two endpoints
+belong to the container, so $A(P)$ is feasible by convexity. Also
+$A(F(p))=S(A(p))$, so $S$ preserves $A(P)$. The linear part of $SF$ is
+a rotation through $2\delta$ up to sign, or the identity for parallel
+lines. Averaging it with the identity gives a similarity of ratio
+$\cos\delta$. This proves the inequality. In $T$ one of the three
+median directions lies within $30^\circ$ of any line. With $t^*$ from
+Theorem~\ref{mirror13} and the rational record witness of area
+$L>0.02655652891977$ included in the rotation supplement, the necessary
+angle is at least $\arccos\sqrt{t^*/L}>7.87^\circ$. For an exact decimal
+comparison put $x=(787/100)(355/113)/180$. Then
+$0.02655652891977(1-x^2/2+x^4/24-x^6/720)^2>0.02605825272416$;
+the alternating cosine series and $\pi<355/113$ give the assertion.
+The general inequality
+also gives an upper bound $4M_n(S)/3$ for all intrinsic-mirror layouts in
+$T$. Section~\ref{oblique} handles the remaining directions.
+\end{proof}
+\section{Excluding reflection about an arbitrary line}\label{oblique}
+
+\paragraph{Coordinates for a movable axis.}
+Write $s=\alpha+\beta$ and $u=\alpha-\beta$ in barycentric coordinates.
+Thus $T=\{(s,u): |u|\le s\le1\}$, its normalized triangle area is half
+the absolute determinant in $(s,u)$, and its squared metric is proportional
+to $3\,ds^2+du^2$. The unoriented median directions are spaced by $60^\circ$.
+A symmetry of $T$ allows us to take
+$p=\tan(\delta)/\sqrt3\in[0,1/3]$, where $\delta\in[0,30^\circ]$ is the
+angle from the nearest median. The axis has equation $u=3ps-b$.
+Writing $D=1+3p^2$, express an orbit as
+\[
+       (s,u)=(y-pz,\,3py+z-b),\qquad z\in\{-d,d\}.
+\]
+The two column vectors are orthogonal in the indicated metric, so reflection
+fixes $y$ and negates $z$. The determinant of the change of variables is
+$D$. Thirteen points of positive minimum area consist of six pairs and
+one axial singleton: the number of singletons is odd and at most two.
+All seven heights are distinct, since a line of constant $y$ cannot
+contain a pair and a third point. We number the heights increasingly from
+0 to 6 and denote the singleton rank by $f$.
+
+Containment of both signs is exactly the following system:
+\begin{align}
+ (1-p)d&\le (1+3p)y-b, &
+ (1+p)d&\le (1-3p)y+b, &
+ y+pd&\le1 . \label{tiltineq}
+\end{align}
+In particular $0\le d\le y\le1$ and $-1\le b\le2$. For $p>0$, call
+the three limiting lines $L,M,R$ in the order displayed, after writing
+each right side as an upper bound on $d$. Their slopes are strictly
+decreasing, including at $p=1/3$. On their lower envelope all contact
+heights on $L$ precede those on $M$, which precede those on $R$,
+allowing equality at a shared corner: the difference of two lines with
+different slopes changes sign at most once and only in the stated order.
+Contact on $L$ is realized by $z=-d$ on $u=-s$, contact on $M$ by
+$z=d$ on $u=s$, and contact on $R$ by $z=-d$ on $s=1$.
+This description includes $d=0$.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.95\linewidth]{oblique-geometry.pdf}
+\caption{A feasible example with $p=1/5$ and $b=12/25$. Left: the dashed
+line is the mirror, the shading is the part of $T$ whose reflections
+also lie in $T$, and thin segments join paired sites. Here all three
+side midpoints are sites (red). Right: the seven orbits in $(y,d)$;
+the upper boundary is the lower envelope of $L,M,R$.}
+\end{figure}
+
+\paragraph{Two contact normalizations.}
+For an arbitrary finite subset of $T$, let $\mu_i$ be its minimum $i$th
+barycentric coordinate. The map
+\[
+     \lambda_i\longmapsto
+       \frac{\lambda_i-\mu_i}{1-\sum_j\mu_j}\qquad(1\le i\le3)
+\]
+is a translation composed with a positive uniform dilation. The
+denominator is in $(0,1]$ for a noncollinear set. The image meets all
+three sides, stays in $T$, and retains the direction of every mirror,
+with all areas multiplied by a factor at least one. Hence for a
+uniform upper bound it suffices to choose one contact rank on each
+of $L,M,R$. This gives $\binom{9}{3}=84$ weakly increasing rank triples
+for each $f$.
+
+For an unrestricted maximizer there is an additional check. Its containing
+triangle $T$ is of least possible area, since an affine map taking any
+smaller enclosing triangle onto $T$ would increase every triangle area.
+Each side midpoint of a least-area enclosing triangle belongs to the
+enclosed convex hull \cite{KL,SM}. The fact holds for the original
+placement, so the mirror is measured in its original Euclidean metric.
+For a direct verification, put one base at $(-1,0),(1,0)$ and its apex
+at $(0,1)$ by an affine change. If all base contacts have positive
+abscissae, choose $0<q<\min x$ over those contacts. With the other two
+sides fixed, replace the base by $y=\epsilon(q-x)$.
+For small $\epsilon>0$ this still contains the finite set. Its area,
+relative to the original, is $(1-q\epsilon)^2/(1-\epsilon^2)<1$.
+Reflect the argument for negative contacts. Containment without any
+contact allows a parallel inward shift. Thus the base contacts bracket
+its midpoint, with a single contact allowed at that midpoint.
+
+The three midpoint heights are
+\[
+ Y_L=\frac{(1-p)/2+pb}{D},\qquad
+ Y_M=\frac{(1+p)/2+pb}{D},\qquad Y_R=\frac{1+pb}{D}.
+\]
+The functional $y=(s+p(u+b))/D$ is strictly monotone on each of the
+three sides for $p>0$. Select contact ranks bracketing $Y_L,Y_M,Y_R$
+in turn, repeating a rank for a midpoint contact if needed. This gives
+$\binom{12}{6}=924$ weakly increasing sextuples for each $f$.
+No assumption that a midpoint is itself a site is needed.
+The signed transverse coordinate $z=(u-3ps+b)/D$ has a fixed weak
+sign along the contact segment of each side. Applying this at the
+midpoints of $M$ and $R$ yields $(3p-1)/2\le b\le3p$,
+used only in the first midpoint-based cover.
+
+\paragraph{The continuous interval check.}
+For $p\le3/40$, Proposition~\ref{angle} bounds the minimum of every
+reflected layout by $M_{13}(1+3p^2)$, where $M_{13}$ is the median
+optimum. Its certified upper endpoint yields
+\[
+    m(P)<0.02605825272416\,(1627/1600)
+          =0.0264979857388802<U .
+\]
+For $3/40\le p\le1/3$ the following rational feasibility test includes
+the whole continuous interval. With $t=U/D$, impose the pair and signed
+triple inequalities of Proposition~\ref{ordered} in $(y,d)$, as well
+as \eqref{tiltineq} and the selected contact equalities.
+The computer-assisted lemma below specifies the outcome.
+
+\begin{lemma}[Computer-assisted exclusion]\label{obcover}
+For $3/40\le p\le1/3$ no chart with one contact on each of $L,M,R$
+admits a configuration of area floor $U$. The more restrictive midpoint
+charts are also empty at that floor.
+\end{lemma}
+
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+Coordinates and contacts & Chart starts & Visited boxes & Unresolved\\\midrule
+$(y,d)$, three contacts & $2{,}352$ & $98{,}710{,}420$ & 0\\
+$(y,d)$, midpoint brackets & $25{,}872$ & $29{,}090{,}302$ & 0\\
+$(x,v)$, three contacts & $31{,}164$ & $475{,}807{,}656$ & 0\\
+$(x,v)$, midpoint brackets & $342{,}804$ & $9{,}266{,}115$ & 0\\
+\bottomrule\end{tabular}
+\end{center}
+\noindent
+For the first two rows the angular intervals have consecutive endpoints
+$450,800,1200,1600,2000$ in units of $1/6000$; position endpoints use
+denominator $600000$. For the two projection rows the angular grid is $1/3600$
+and the position grid is $1/360000$. Split $[270,600]$, $[600,900]$
+and $[900,1200]$ into respectively 19, 17 and 17 nearly equal closed
+strips. Each row includes all seven ranks for the singleton, corner
+coincidences and both endpoints of each strip. Either three-contact row
+suffices for the uniform exclusion. The midpoint rows provide two
+further checks for unrestricted maximizers.
+
+
+Here are the bounds used to check the lemma. Both implementations keep
+closed real boxes with integer grid endpoints. In the first, for each
+pair-signed triple the coefficients of the offsets are signed differences
+of two ordered heights. Replace the offsets by their favourable endpoints
+and maximize the resulting affine function of the heights over the box.
+Apply this to both signs. If both upper bounds fall below $2t$, the box
+is empty. A forced sign allows endpoint clipping by a secant upper bound:
+the envelope in any one offset is a maximum of affine functions, hence
+convex, and the affine interpolant of its endpoint bounds majorizes it.
+Pair areas also bound adjacent heights apart. For an affine constraint
+$\sum c_i x_i\le d$, eliminating the other variables at their most
+permissive endpoints supplies a closed outer bound for each variable.
+The coefficients in \eqref{tiltineq} vary monotonically in $p$ when
+written as $(1\mp p)d-(1\pm3p)y$; use the permissive endpoint for
+each inequality and the opposite endpoint for the reverse inequality
+at a contact. The base is handled in the same way. The determinant cutoff
+is rounded down, and all coordinate cuts are rounded outwards.
+
+For a separate implementation take $x=s+pu$, $v=|u-3ps+b|$ and
+$B=b+1$. Its determinant cutoff is now $UD$ for pair areas in projection
+coordinates. Its three support inequalities are
+\[
+ v+b\le\frac{1+3p}{1-p}x,\qquad
+ v-b\le\frac{1-3p}{1+p}x,\qquad
+ x+p(B+v)\le D+p .
+\]
+Here $x,v,B\ge0$. The two ratios and the base right side are monotone
+on the parameter range. These inequalities bound the original real points
+also at the endpoints. The initial projection box is valid because
+$0\le x=s+pu\le1+p$ and $0\le v=Dd\le D$. The projected midpoint heights are simply
+$(1-p)/2,(1+p)/2,1$. This implementation evaluates signed determinants
+from the choices of physical member of each orbit. For a forced sign
+its upper affine envelope supplies coordinate cuts using the least
+possible nonnegative height gap as a slope bound on each offset.
+Its subdivisions are ternary, with shared endpoints. The two programs
+have different grids, cut rules and trees. A terminal box too narrow
+for a split counts as unresolved unless a mathematical inequality has
+already excluded it. All displayed covers have zero unresolved boxes.
+
+\begin{proof}[Proof of Theorem~\ref{nonsymmetric}]
+The small-angle inequality and the finite exclusion cover every mirror
+direction and offset. The comparison witness gives a strictly larger
+value. Proposition~\ref{rotation-orders} gives a strict upper bound below $U$ for every nonidentity rotation.
+Every isometry preserving this finite set fixes its average.
+It is consequently a rotation, a reflection or the identity.
+\end{proof}
+
+\begin{corollary}
+The orbit of each unrestricted maximizer under the container group
+consists of six distinct unlabeled sets. Its two classes modulo container
+rotations are exchanged by reflection. The two mirror images are
+incongruent under every orientation-preserving Euclidean isometry.
+\end{corollary}
+\begin{proof}
+The container action is free by Theorem~\ref{nonsymmetric}. An
+orientation-preserving congruence to a mirror image would compose
+with the reflection to give an orientation-reversing stabilizer.
+\end{proof}
+
+
+\subsection*{AI assistance}
+GPT-6.2 Astra assisted with the mathematical derivations, the
+verification code and the preparation of the manuscript.
+
+\clearpage
+\appendix
+
+\section{The sharp threefold optimum}\label{cyclic-appendix}
+\subsection{The extremal value}
+Write $m(S)$ for the least area of a triangle determined by three distinct
+points of $S$. We use affine coordinates in $\T=\{(x,y): x,y\geq 0,\
+x+y\leq1\}$. For $p,q,r\in\T$, put $\D(p,q,r)=\det(q-p,r-p)$.
+Then $|\D|$ is the area divided by the area of $\T$, hence the desired
+area in a unit-area equilateral triangle. The map $R(x,y)=(1-x-y,x)$
+represents the rotation in these coordinates.
+
+\begin{theorem}\label{thm}
+For $|S|=13$ and $RS=S$, the maximum of $m(S)$ in unit-area normalization
+is the unique real zero in $(0,1/3)$ of
+\begin{align*}
+P(t)={}&73721495520t^9-28989933772626t^8+36136102250502t^7\\
+ &+26647784409591t^6+6104440712466t^5+524696397237t^4\\
+ &+12608633230t^3+1511801221t^2+183268318t-5852644.
+\end{align*}
+The polynomial is irreducible over $\Q$. All maximizing sets are images
+of one arrangement under the symmetries of the equilateral triangle.
+\end{theorem}
+
+\begin{center}
+\begin{minipage}[c]{0.37\linewidth}
+\includegraphics[width=\linewidth]{cyclic-layout.pdf}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.58\linewidth}\small
+Each marker shape denotes one orbit of three. The centroid forms a
+singleton. The shaded regions are three of the 21 minimum-area triangles,
+related by rotation. A rational approximation and an exact check of all
+286 areas accompany the proof.
+\end{minipage}
+\end{center}
+\subsection{Enclosing every competing arrangement}
+Each noncentral orbit has size three. Since $13\equiv1\pmod3$, a cyclic
+set of thirteen distinct points contains the centroid $o=(1/3,1/3)$ and
+four noncentral orbits. Each orbit meets the closed triangle
+$K=\operatorname{conv}\{(0,0),(1,0),o\}$. The three rotated copies of $K$
+cover $\T$, with coincident edges allowed. Choosing representatives $u_i$
+in $K$ therefore covers the entire configuration space. Define
+\[
+  t_0=98257/4000000=0.02456425,\qquad r=10^{-4}.
+\]
+Let $B$ be the product of the four closed coordinate squares of radius $r$
+in the supremum norm about the following rational centers, in this order.
+\[
+\begin{array}{c|rr}
+ i&x&y\\ \hline
+ 0&0.62674368&0\\
+ 1&0.20425840&0\\
+ 2&0.38588295&0.10425080\\
+ 3&0.85764381&0.05814228
+\end{array}
+\]
+Let $B'$ use the reflected centers $H(x,y)=(1-x-y,y)$ with the same
+coordinate radius. Applying $H$ to $B'$ gives a subset of the product
+with the original centers and radius $2r$.
+
+\begin{lemma}\label{global}
+For every representative tuple in $K^4$ attaining $m(S)\geq t_0$, some
+permutation of the tuple lies in $B$ or $B'$.
+\end{lemma}
+\begin{proof}[Computer-assisted proof]
+For three closed triangles $U,V,W$, the maximum of $|\D|$ on
+$U\times V\times W$ is attained on a triple of vertices. Fixing two
+arguments makes $\D$ affine in the third, so the assertion follows by
+successive convex combination. This bound also applies when two argument
+domains are rotated copies of the same representative cell. Treating their
+vertices independently only enlarges the domain of maximization.
+
+Starting with four copies of $K$, subdivide a coarsest cell. For equal
+parent cells enumerate multisets of children, since the orbit labels may
+be permuted. Close a tuple whenever a triple of point domains has all its
+vertex determinants strictly below $t_0$ in absolute value. Also close
+tuples with a bijection of their four cells into the four squares of
+either box. A singleton domain represents $o$. These two closures and
+subdivision cover all cases, including ties and cell boundaries.
+
+The following independent runs used exact integer coordinates with common
+denominator $D$. They tested a vertex value against $\lceil t_0 D^2\rceil$.
+Both traversals ended before their depth limit; each had zero unresolved
+tuples. The local counts refer to tuples enclosed in the two boxes.
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+Subdivision&$D$&Visited tuples&Local closures\\ \midrule
+Four midpoint triangles&$3\cdot2^{20}$&28,337,961&95,590\\
+Longest-edge bisection&$3\cdot2^{24}$&76,966,981&102,862\\ \bottomrule
+\end{tabular}
+\end{center}
+The second implementation uses barycentric coordinates and the shoelace
+formula. The files and invocation parameters are listed in the rotation supplement.
+\end{proof}
+
+
+\subsection{The unique local maximum}
+Write $u_i=(x_{2i},x_{2i+1})$. Label $p_{3i+j}=R^j u_i$ for
+$0\le i<4$, $0\le j<3$, and put $p_{12}=o$. Use $w=(x_0,\ldots,x_7,t)$
+as coordinates. Define the first seven entries of $F(w)$ by
+$s\D(p_i,p_j,p_k)-t$ for the following signed triples.
+\[
+\begin{array}{c|rrrrrrr}
+(i,j,k)&(0,1,7)&(0,3,9)&(0,5,12)&(0,8,12)&(3,4,6)&(3,8,10)&(6,9,11)\\
+s&-&-&+&-&+&-&-
+\end{array}
+\]
+The final two entries are $x_1$ and $x_3$, the inward coordinates at the
+two active boundary edges. Write $J=DF$ and let $c$ be the rational
+40-place center in \texttt{rotation-local.json}. Its last coordinate is
+\[
+ c_t=0.0245642594916534435827828570608096748083 ,
+\]
+where the subscript $t$ denotes the last component. Set $\epsilon=10^{-35}$
+and $Y=J(c)^{-1}$. All matrix comparisons below are entrywise except for
+the induced infinity norm.
+
+\begin{lemma}\label{local}
+The equation $F=0$ has a unique root $w^*$ within $\epsilon$ of $c$.
+It attains $t^*>t_0$. In the product of squares of radius $2r$ about the
+centers of $B$, every feasible layout with area at least $t^*$ equals
+that root as an ordered tuple.
+\end{lemma}
+\begin{proof}
+Let $S=\sum_{j=0}^7|\partial J/\partial x_j|$. The Jacobian is affine in
+the point coordinates and independent of $t$. Exact rational evaluation
+gives $\|YF(c)\|_\infty<3.47\cdot10^{-41}$. With $E=|Y|S$ one has
+$\epsilon\|E\|_\infty<10^{-30}$. Thus $w\mapsto w-YF(w)$ is a
+contraction of the closed $\epsilon$-cube into itself. Its fixed point is
+the asserted root. At the root the other simplex inequalities are strict.
+All 21 entries in the threefold orbits of the seven signed triples attain
+$t^*$. Each of the other 265 absolute determinants at $c$ exceeds $c_t$
+by more than $10^{-8}$. Moving each representative by $\epsilon$ changes
+each determinant by at most $16\epsilon+32\epsilon^2$. The two boundary
+coordinates vanish since they are components of $F$. This proves feasibility.
+
+Let $\rho=2r+\max_{j<8}|c_j-b_j|+\epsilon$, where $b_j$ are the eight
+box-center coordinates. Put $M=\rho E$. Exact arithmetic gives
+$\|M\|_\infty<0.02518$. For the averaged Jacobian $A$ between $w^*$ and
+any test point in these boxes one has $|Y(A-J(c))|\leq M$. The Neumann
+series bounds $|A^{-1}-Y|$ by $(I-M)^{-1}M|Y|$. After adding this bound
+to the last row of $Y$, \emph{every} entry is less than $-0.0426$.
+Also $16\rho+32\rho^2<c_t-\epsilon$, so each listed orientation keeps its
+sign. At any feasible height $t$, all entries of $F(w)$ are nonnegative.
+The identity $w-w^*=A^{-1}F(w)$ now gives $t\leq t^*$, with equality
+forcing $F(w)=0$ and then $w=w^*$. This proves strict optimality.
+\end{proof}
+
+
+\subsection{Recovering the polynomial and replaying the proof}\label{sec:replay}
+Lemmas~\ref{global} and \ref{local} prove global optimality within the cyclic
+class and uniqueness up to reflection and relabeling. To obtain the
+polynomial, impose $x_1=x_3=0$ and write
+$(a,b,u,v,h,k)=(x_0,x_2,x_4,x_5,x_6,x_7)$. Let $f_1,\ldots,f_7$
+be the seven contact equations in their displayed order. Equations $f_3$
+and $f_2$ yield
+\[
+ b=(2a-1-3t)/(3a-1),\qquad k=t/(a-b).
+\]
+Solve the linear pair $f_1=f_4=0$ for $(u,v)$ and $f_6=0$ for $h$.
+Substitution in $f_5$ and $f_7$ leaves two polynomials in $(a,t)$ after
+clearing denominators. The denominators are nonzero throughout the
+isolating cube, as verified by bounding the nonconstant terms of their
+translations to $c$. The resultant in $a$ therefore vanishes at $t^*$.
+Exact factorization gives a single irreducible factor vanishing in the
+isolating interval, namely $P$. Its reduction modulo 71 has degree nine
+and is irreducible. A Sturm count gives exactly one root of
+$P$ in $(0,1/3)$. This proves Theorem~\ref{thm}.
+
+
+\begin{thebibliography}{99}
+\bibitem{CF} D. Cantrell, thirteen-point construction (June 2007),
+in E. Friedman's \emph{The Heilbronn Problem for Triangles}, entry 13.
+\href{https://web.archive.org/web/20071021091728/http://stetson.edu:80/~efriedma/heiltri/}{Archived table, 21 October 2007};
+\href{https://web.archive.org/web/20100613010619id_/http://www2.stetson.edu/~efriedma/heiltri/ht13c.gif}{archived diagram, 13 June 2010}.
+
+\bibitem{Stead} T. Stead, \emph{The Heilbronn problem for triangles}.
+Coordinates, historical records and source attributions.
+\url{https://math.tejstead.com/heilbronn/triangle/}.
+
+\bibitem{Dec} F. De Comit\'e and J.-P. Delahaye, Automated proofs in
+geometry: computing upper bounds for the Heilbronn problem for triangles,
+\href{https://arxiv.org/abs/0911.4375}{arXiv:0911.4375v3} (2010).
+
+\bibitem{SM} N. Sudermann-Merx, Heilbronn's problem in the unit triangle:
+computational optimality certificates for $n\le8$,
+\href{https://arxiv.org/abs/2607.15021v3}{arXiv:2607.15021v3} (2026).
+
+\bibitem{H9} E. Hendren, A computer-assisted proof of optimality for
+Heilbronn's problem with nine points in a triangle (2026).
+\href{https://doi.org/10.5281/zenodo.24331376}{doi:10.5281/zenodo.24331376}.
+
+\bibitem{SS} N. Sudermann-Merx and T. Stead, A record-winning optimization
+algorithm for the Heilbronn triangle problem with AI assistance,
+\href{https://arxiv.org/abs/2611.38364}{arXiv:2611.38364} (2026).
+
+\bibitem{KL} V. Klee and M. C. Laskowski, Finding the smallest triangles
+containing a given convex polygon, \emph{J. Algorithms} \textbf{6} (1985),
+359--375. \href{https://doi.org/10.1016/0196-6774(85)90005-7}{doi:10.1016/0196-6774(85)90005-7}.
+\end{thebibliography}
+\end{document}

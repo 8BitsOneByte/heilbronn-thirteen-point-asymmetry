@@ -1,0 +1,8 @@
+{
+  "labeled_triples": 286,
+  "distinct": 146,
+  "active": 11,
+  "radius": "1/1000000000000000000000000000000000000000000",
+  "maximum_inverse_row_bound": -0.02150633789333558,
+  "smallest_inactive_slack": 0.00021004050142562781
+}

@@ -1,0 +1,545 @@
+{
+  "date_utc": "2026-12-11",
+  "sources": {
+    "Crossref": {
+      "query_url": "https://api.crossref.org/works?query.title=Heilbronn+triangle&rows=160&filter=until-pub-date%3A2026-12-11&select=title%2CDOI",
+      "records_read": 160,
+      "title_matches": 158,
+      "title_matched_identifiers": [
+        "10.1046/j.1439-0353.2002.01059.x",
+        "10.1111/j.1438-8677.1929.tb01603.x",
+        "10.1111/j.1438-8677.1932.tb00062.x",
+        "10.1515/9783112482384-005",
+        "10.1515/9783112482384-006",
+        "10.5771/2941-0363-2010-9-7",
+        "10.1007/978-3-030-41258-6_23",
+        "10.1016/j.jnt.2017.10.010",
+        "10.1142/s1793042117500865",
+        "10.1515/9783110923179.3931",
+        "10.1112/s0025579300001315",
+        "10.53458/zhvwf.v9i3.5651",
+        "10.53458/zhvwf.v10i1.5675",
+        "10.1016/0022-314x(84)90088-x",
+        "10.1070/rm2011v066n02abeh004740",
+        "10.1127/jmogv/22/1933/119",
+        "10.26650/oba.936599",
+        "10.24904/footbridge2022.146",
+        "10.1017/cbo9780511519406.011",
+        "10.1515/9780773563629-007",
+        "10.1515/9783112664469",
+        "10.1515/9783111404721-002",
+        "10.1515/9783111488349-008",
+        "10.1515/9783111500539",
+        "10.1515/9783111638768",
+        "10.1515/9783112628461-002",
+        "10.1515/9783112664469-002",
+        "10.1007/978-3-476-03375-8_10",
+        "10.37307/j.2366-2913.2026.02.07",
+        "10.1002/stab.200102780",
+        "10.1007/978-3-642-46585-7_12",
+        "10.2307/40083838",
+        "10.53458/zhvwf.v6i1.4192",
+        "10.1007/978-3-663-20250-9_8",
+        "10.1007/bf02604079",
+        "10.1007/bf02604563",
+        "10.1007/bf02604450",
+        "10.1007/bf02604178",
+        "10.1007/bf02614819",
+        "10.1007/bf02626595",
+        "10.1002/stab.201610365",
+        "10.1002/stab.202000045",
+        "10.1515/bd.1989.23.12.1305",
+        "10.1515/9783110884111-016",
+        "10.4064/aa156-3-5",
+        "10.1007/978-3-662-33979-4_1",
+        "10.1215/00127094-2010-007",
+        "10.5771/9783748944867-255",
+        "10.11129/9783955534691-002",
+        "10.11129/9783955535216-015",
+        "10.1090/proc/17450",
+        "10.1112/jlms/s1-36.1.177",
+        "10.53458/sh.v37i3.15143",
+        "10.53458/a21azf94",
+        "10.7767/zrgga.1940.60.1.440",
+        "10.2749/101686602777965432",
+        "10.1112/blms/9.2.219",
+        "10.1007/978-3-476-03295-9_54",
+        "10.1007/978-3-642-56301-0_46",
+        "10.1515/9783110882087-075",
+        "10.1515/9783110923179.3983",
+        "10.1159/000049749",
+        "10.3840/000709",
+        "10.3840/07000709",
+        "10.1090/bull/1492",
+        "10.1002/rsa.21109",
+        "10.1093/ref:odnb/51633",
+        "10.1093/gmo/9781561592630.article.o002468",
+        "10.7546/nntdm.2021.27.3.104-112",
+        "10.1007/978-3-662-64687-8_123",
+        "10.53458/sh.v33i1.16351",
+        "10.3917/sens.454.0264",
+        "10.1515/9783035629149-025",
+        "10.1515/9783035629163-025",
+        "10.11129/9783955536657-023",
+        "10.53458/wvjh.v2i.13310",
+        "10.53458/sh.v34i1.15747",
+        "10.1007/978-3-642-52090-7_12",
+        "10.1097/00005392-200112000-00020",
+        "10.9785/cr-2022-380112",
+        "10.1016/j.jcta.2011.09.003",
+        "10.1353/document.2018",
+        "10.53458/sh.v41i3.15825",
+        "10.53458/kt76x828",
+        "10.37236/1623",
+        "10.1093/qmath/18.1.339",
+        "10.9734/bjmcs/2016/24648",
+        "10.1007/s00493-003-0040-1",
+        "10.1016/j.disc.2007.07.101",
+        "10.1112/jlms/s1-26.3.198",
+        "10.1112/plms/s3-25.2.193",
+        "10.1112/plms/s3-25.3.543",
+        "10.1112/jlms/s2-4.3.545",
+        "10.4064/aa-17-3-227-229",
+        "10.1007/bf02559540",
+        "10.1112/s0025579300004459",
+        "10.7546/nntdm.2025.31.2.305-310",
+        "10.1007/bf01306914",
+        "10.3792/pjaa.53.1",
+        "10.3792/pjaa.53.25",
+        "10.1134/s0081543817010060",
+        "10.53458/sh.v16i2.18067",
+        "10.3139/9783446475243.023",
+        "10.53458/wfr.vi26/27.8118",
+        "10.53458/1x9zz897",
+        "10.53458/zgfe8p32",
+        "10.53458/sh.v33i3.16266",
+        "10.53458/wfr.vi90/91.4899",
+        "10.53458/wfr.v59i.11398",
+        "10.53458/wfr.v45i.14053",
+        "10.53458/m622c488",
+        "10.53458/wfr.vi30.14470",
+        "10.53458/wfr.v80i.7282",
+        "10.53458/wfr.vi28/29.8431",
+        "10.53458/sh.v72i1.1193",
+        "10.53458/sh.v18i3.17938",
+        "10.53458/wfr.v56i.11710",
+        "10.53458/sh.v30i3.16737",
+        "10.53458/wfr.v44i.14154",
+        "10.53458/sh.v48i1.10759",
+        "10.53458/wfr.v68i.10158",
+        "10.1002/bewi.19840070204",
+        "10.3917/sens.454.0262",
+        "10.1515/9783110533187-052",
+        "10.11129/9783955535193-015",
+        "10.53458/zhvwf.v7i3.4921",
+        "10.1016/j.jnt.2025.01.013",
+        "10.1002/stab.200302210",
+        "10.1007/bf03226129",
+        "10.4064/aa-37-1-221-231",
+        "10.18653/2026.wmt-main.128",
+        "10.4324/9780203043356-7",
+        "10.1112/jlms.70371",
+        "10.1007/bf02787556",
+        "10.4064/aa140-2-1",
+        "10.37236/189",
+        "10.1007/978-3-319-00416-7_22",
+        "10.14492/hokmj/2023-763",
+        "10.1016/j.jalgebra.2010.09.043",
+        "10.11129/detail.9783034615266.80",
+        "10.1515/9783111458236-005",
+        "10.53458/bkdjsd19",
+        "10.53458/litbw.vi5.13474",
+        "10.53458/sh.v67i3.1071",
+        "10.53458/sh.v39i3.14912",
+        "10.1002/stab.200990027",
+        "10.11129/9783955535513-020",
+        "10.11129/9783955535889-026",
+        "10.1090/s0025-5718-07-01999-0",
+        "10.1007/978-3-476-02897-6_22",
+        "10.53458/sh.v54i3.6015",
+        "10.2307/3610369",
+        "10.53458/sh.v12i5.18434",
+        "10.53458/wfr.v42i.14216",
+        "10.1515/9783110533187-053",
+        "10.14361/9783839404669-004",
+        "10.7767/omz.1958.13.78.345",
+        "10.1360/csb1992-37-10-875"
+      ],
+      "selected_geometry_titles": [
+        [
+          "A Heilbronn Type Inequality for Plane Nonagons",
+          "10.1007/978-3-030-41258-6_23"
+        ],
+        [
+          "Heilbronn Triangles in the Unit Square",
+          "10.3840/000709"
+        ],
+        [
+          "Heilbronn Triangles in the Unit Square",
+          "10.3840/07000709"
+        ],
+        [
+          "Heilbronn triangle\u2010type problems in the unit square\u00a0[0,1]<sup>2</sup>",
+          "10.1002/rsa.21109"
+        ],
+        [
+          "New Lower Bounds for Heilbronn Numbers",
+          "10.37236/1623"
+        ]
+      ]
+    },
+    "DataCite": {
+      "query_url": "https://api.datacite.org/dois?query=titles.title%3A%28Heilbronn+AND+%28triangle+OR+triangles+OR+problem+OR+configuration+OR+configurations%29%29&page%5Bsize%5D=200",
+      "records_read": 58,
+      "title_matches": 58,
+      "title_matched_identifiers": [
+        "10.5281/zenodo.24657328",
+        "10.5281/zenodo.24657329",
+        "10.5281/zenodo.24696958",
+        "10.5281/zenodo.24697668",
+        "10.5281/zenodo.24705793",
+        "10.5281/zenodo.22674657",
+        "10.5281/zenodo.22674658",
+        "10.5281/zenodo.24234316",
+        "10.5281/zenodo.24234317",
+        "10.5281/zenodo.24440646",
+        "10.5281/zenodo.24703811",
+        "10.48550/arxiv.2305.18253",
+        "10.83295/85n3-vjvy",
+        "10.48550/arxiv.2611.38364",
+        "10.5281/zenodo.24619301",
+        "10.5281/zenodo.24619302",
+        "10.5281/zenodo.24703778",
+        "10.5281/zenodo.24868196",
+        "10.5281/zenodo.24619507",
+        "10.5281/zenodo.24619508",
+        "10.5281/zenodo.24875190",
+        "10.48550/arxiv.0911.4375",
+        "10.5281/zenodo.24500508",
+        "10.5281/zenodo.24500509",
+        "10.5281/zenodo.24703659",
+        "10.5281/zenodo.21739767",
+        "10.5281/zenodo.21739766",
+        "10.5281/zenodo.21751173",
+        "10.48550/arxiv.2609.25035",
+        "10.48550/arxiv.2006.05269",
+        "10.48550/arxiv.2408.13755",
+        "10.48550/arxiv.1210.6509",
+        "10.5281/zenodo.24618957",
+        "10.5281/zenodo.24618958",
+        "10.5281/zenodo.24447261",
+        "10.5281/zenodo.24447262",
+        "10.5281/zenodo.24641266",
+        "10.5281/zenodo.24641267",
+        "10.5281/zenodo.24619615",
+        "10.5281/zenodo.24619616",
+        "10.5281/zenodo.19646698",
+        "10.5281/zenodo.19646699",
+        "10.5281/zenodo.24704000",
+        "10.5281/zenodo.24704001",
+        "10.48550/arxiv.2512.14505",
+        "10.48550/arxiv.math/9902043",
+        "10.48550/arxiv.1206.3966",
+        "10.5281/zenodo.24903708",
+        "10.5281/zenodo.24903709",
+        "10.5281/zenodo.24948594",
+        "10.5281/zenodo.24961371",
+        "10.5281/zenodo.24235665",
+        "10.5281/zenodo.24235666",
+        "10.5281/zenodo.24703702",
+        "10.5281/zenodo.24903644",
+        "10.5281/zenodo.24903645",
+        "10.5281/zenodo.24948523",
+        "10.5281/zenodo.24961344"
+      ],
+      "selected_geometry_titles": [
+        [
+          "A 13/200 Upper Bound for the Nine-Point Heilbronn Problem in Convex Regions",
+          "10.5281/zenodo.24657328"
+        ],
+        [
+          "A 13/200 Upper Bound for the Nine-Point Heilbronn Problem in Convex Regions",
+          "10.5281/zenodo.24657329"
+        ],
+        [
+          "A 13/200 Upper Bound for the Nine-Point Heilbronn Problem in Convex Regions",
+          "10.5281/zenodo.24696958"
+        ],
+        [
+          "A 13/200 Upper Bound for the Nine-Point Heilbronn Problem in Convex Regions",
+          "10.5281/zenodo.24697668"
+        ],
+        [
+          "A 13/200 Upper Bound for the Nine-Point Heilbronn Problem in Convex Regions",
+          "10.5281/zenodo.24705793"
+        ],
+        [
+          "A Two-Phase Heuristic Search Approach to the Heilbronn Triangle Problem for n = 10, 11, 12",
+          "10.5281/zenodo.22674657"
+        ],
+        [
+          "A Two-Phase Heuristic Search Approach to the Heilbronn Triangle Problem for n = 10, 11, 12",
+          "10.5281/zenodo.22674658"
+        ],
+        [
+          "A computer-assisted proof that the known nine-point Heilbronn configuration in the unit square is optimal",
+          "10.5281/zenodo.24234316"
+        ],
+        [
+          "A computer-assisted proof that the known nine-point Heilbronn configuration in the unit square is optimal",
+          "10.5281/zenodo.24234317"
+        ],
+        [
+          "A computer-assisted proof that the known nine-point Heilbronn configuration in the unit square is optimal",
+          "10.5281/zenodo.24440646"
+        ],
+        [
+          "A computer-assisted proof that the known nine-point Heilbronn configuration in the unit square is optimal",
+          "10.5281/zenodo.24703811"
+        ],
+        [
+          "A new upper bound for the Heilbronn triangle problem",
+          "10.48550/arxiv.2305.18253"
+        ],
+        [
+          "A power improvement in the Heilbronn triangle lower bound",
+          "10.83295/85n3-vjvy"
+        ],
+        [
+          "A record-winning optimization algorithm for the Heilbronn triangle problem with AI assistance",
+          "10.48550/arxiv.2611.38364"
+        ],
+        [
+          "Anchored Heilbronn numbers in a triangle",
+          "10.5281/zenodo.24619301"
+        ],
+        [
+          "Anchored Heilbronn numbers in a triangle",
+          "10.5281/zenodo.24619302"
+        ],
+        [
+          "Anchored Heilbronn numbers in a triangle",
+          "10.5281/zenodo.24703778"
+        ],
+        [
+          "Anchored Heilbronn numbers in a triangle",
+          "10.5281/zenodo.24868196"
+        ],
+        [
+          "Anchored Heilbronn numbers in a triangle: case checks, verification programs and receipts",
+          "10.5281/zenodo.24619507"
+        ],
+        [
+          "Anchored Heilbronn numbers in a triangle: case checks, verification programs and receipts",
+          "10.5281/zenodo.24619508"
+        ],
+        [
+          "Anchored Heilbronn numbers in a triangle: case checks, verification programs and receipts",
+          "10.5281/zenodo.24875190"
+        ],
+        [
+          "Automated Proofs in Geometry : Computing Upper Bounds for the Heilbronn Problem for Triangles",
+          "10.48550/arxiv.0911.4375"
+        ],
+        [
+          "Critical triangles in best-known Heilbronn configurations: rattlers, walls and flat directions",
+          "10.5281/zenodo.24500508"
+        ],
+        [
+          "Critical triangles in best-known Heilbronn configurations: rattlers, walls and flat directions",
+          "10.5281/zenodo.24500509"
+        ],
+        [
+          "Critical triangles in best-known Heilbronn configurations: rattlers, walls and flat directions",
+          "10.5281/zenodo.24703659"
+        ],
+        [
+          "Heilbronn triangle problem (Erd\u0151s #507): exact-certified unit-disk configurations for n = 5..40 (DISK_TABLE v1.1)",
+          "10.5281/zenodo.21739767"
+        ],
+        [
+          "Heilbronn triangle problem (Erd\u0151s #507): exact-certified unit-disk configurations for n = 5..48 (DISK_TABLE v1.2)",
+          "10.5281/zenodo.21739766"
+        ],
+        [
+          "Heilbronn triangle problem (Erd\u0151s #507): exact-certified unit-disk configurations for n = 5..48 (DISK_TABLE v1.2)",
+          "10.5281/zenodo.21751173"
+        ],
+        [
+          "KKT Stresses, Affine Moments, and Separator Flux in the Heilbronn Triangle Problem",
+          "10.48550/arxiv.2609.25035"
+        ],
+        [
+          "New bounds for the Heilbronn triangle problem",
+          "10.48550/arxiv.2006.05269"
+        ],
+        [
+          "Priority digest: optimal Heilbronn configuration for nine points in a disk (SHA-256 commitment)",
+          "10.5281/zenodo.24618957"
+        ],
+        [
+          "Priority digest: optimal Heilbronn configuration for nine points in a disk (SHA-256 commitment)",
+          "10.5281/zenodo.24618958"
+        ],
+        [
+          "Priority digest: optimal Heilbronn configuration for ten points in a triangle (SHA-256 commitment)",
+          "10.5281/zenodo.24447261"
+        ],
+        [
+          "Priority digest: optimal Heilbronn configuration for ten points in a triangle (SHA-256 commitment)",
+          "10.5281/zenodo.24447262"
+        ],
+        [
+          "SHA-256 commitment: A 13/200 upper bound for the nine-point Heilbronn problem in convex regions",
+          "10.5281/zenodo.24641266"
+        ],
+        [
+          "SHA-256 commitment: A 13/200 upper bound for the nine-point Heilbronn problem in convex regions",
+          "10.5281/zenodo.24641267"
+        ],
+        [
+          "SHA-256 commitment: Small Heilbronn values across containers: bounds, configurations and equality",
+          "10.5281/zenodo.24619615"
+        ],
+        [
+          "SHA-256 commitment: Small Heilbronn values across containers: bounds, configurations and equality",
+          "10.5281/zenodo.24619616"
+        ],
+        [
+          "Small Heilbronn values across containers: bounds, configurations and equality",
+          "10.5281/zenodo.24704000"
+        ],
+        [
+          "Small Heilbronn values across containers: bounds, configurations and equality",
+          "10.5281/zenodo.24704001"
+        ],
+        [
+          "Solving the Heilbronn Triangle Problem using Global Optimization Methods",
+          "10.48550/arxiv.2512.14505"
+        ],
+        [
+          "The Average-Case Area of Heilbronn-Type Triangles",
+          "10.48550/arxiv.math/9902043"
+        ],
+        [
+          "The smallest triangles at a Heilbronn optimum: a stress bound and a rank conjecture",
+          "10.5281/zenodo.24903708"
+        ],
+        [
+          "The smallest triangles at a Heilbronn optimum: a stress bound and a rank conjecture",
+          "10.5281/zenodo.24903709"
+        ],
+        [
+          "The smallest triangles at a Heilbronn optimum: a stress bound and a rank conjecture",
+          "10.5281/zenodo.24948594"
+        ],
+        [
+          "The smallest triangles at a Heilbronn optimum: a stress bound and a rank conjecture",
+          "10.5281/zenodo.24961371"
+        ],
+        [
+          "The structure of best-known Heilbronn configurations in the unit square: certificates, geometric families and a crossover at n = 43",
+          "10.5281/zenodo.24235665"
+        ],
+        [
+          "The structure of best-known Heilbronn configurations in the unit square: certificates, geometric families and a crossover at n = 43",
+          "10.5281/zenodo.24235666"
+        ],
+        [
+          "The structure of best-known Heilbronn configurations in the unit square: certificates, geometric families and a crossover at n = 43",
+          "10.5281/zenodo.24703702"
+        ],
+        [
+          "Verification package for \"The smallest triangles at a Heilbronn optimum: a stress bound and a rank conjecture",
+          "10.5281/zenodo.24903644"
+        ],
+        [
+          "Verification package for \"The smallest triangles at a Heilbronn optimum: a stress bound and a rank conjecture",
+          "10.5281/zenodo.24903645"
+        ],
+        [
+          "Verification package for \"The smallest triangles at a Heilbronn optimum: a stress bound and a rank conjecture",
+          "10.5281/zenodo.24948523"
+        ],
+        [
+          "Verification package for \"The smallest triangles at a Heilbronn optimum: a stress bound and a rank conjecture",
+          "10.5281/zenodo.24961344"
+        ]
+      ]
+    },
+    "arXiv": {
+      "query_url": "https://export.arxiv.org/api/query?search_query=ti%3AHeilbronn+AND+%28ti%3Atriangle+OR+ti%3Aproblem+OR+ti%3Aconfiguration%29&start=0&max_results=120",
+      "records_read": 17,
+      "title_matches": 17,
+      "title_matched_identifiers": [
+        "http://arxiv.org/abs/1703.03297v12",
+        "http://arxiv.org/abs/2305.18253v1",
+        "http://arxiv.org/abs/2611.38364v1",
+        "http://arxiv.org/abs/0911.4375v3",
+        "http://arxiv.org/abs/2212.01311v1",
+        "http://arxiv.org/abs/2603.11107v3",
+        "http://arxiv.org/abs/2607.15021v3",
+        "http://arxiv.org/abs/2510.26644v1",
+        "http://arxiv.org/abs/2405.12945v1",
+        "http://arxiv.org/abs/2609.25035v1",
+        "http://arxiv.org/abs/2006.05269v13",
+        "http://arxiv.org/abs/2408.13755v1",
+        "http://arxiv.org/abs/1210.6509v2",
+        "http://arxiv.org/abs/2512.14505v1",
+        "http://arxiv.org/abs/math/9902043v5",
+        "http://arxiv.org/abs/1206.3966v3",
+        "http://arxiv.org/abs/2211.15715v4"
+      ],
+      "selected_geometry_titles": [
+        [
+          "A lower bound for Heilbronn's triangle-problem",
+          "http://arxiv.org/abs/1703.03297v12"
+        ],
+        [
+          "A new upper bound for the Heilbronn triangle problem",
+          "http://arxiv.org/abs/2305.18253v1"
+        ],
+        [
+          "A record-winning optimization algorithm for the Heilbronn triangle problem with AI assistance",
+          "http://arxiv.org/abs/2611.38364v1"
+        ],
+        [
+          "Automated Proofs in Geometry : Computing Upper Bounds for the Heilbronn Problem for Triangles",
+          "http://arxiv.org/abs/0911.4375v3"
+        ],
+        [
+          "From Global Optimization to Exact Coordinates: Heilbronn's Triangle Problem on the Unit Square Using Mixed-Integer Nonlinear Optimization",
+          "http://arxiv.org/abs/2603.11107v3"
+        ],
+        [
+          "Heilbronn's Problem in the Unit Triangle: Computational Optimality Certificates for $n \\le 8$",
+          "http://arxiv.org/abs/2607.15021v3"
+        ],
+        [
+          "Heilbronn's triangle problem in three dimensions",
+          "http://arxiv.org/abs/2510.26644v1"
+        ],
+        [
+          "KKT Stresses, Affine Moments, and Separator Flux in the Heilbronn Triangle Problem",
+          "http://arxiv.org/abs/2609.25035v1"
+        ],
+        [
+          "New bounds for the Heilbronn triangle problem",
+          "http://arxiv.org/abs/2006.05269v13"
+        ],
+        [
+          "Solving the Heilbronn Triangle Problem using Global Optimization Methods",
+          "http://arxiv.org/abs/2512.14505v1"
+        ],
+        [
+          "The Average-Case Area of Heilbronn-Type Triangles",
+          "http://arxiv.org/abs/math/9902043v5"
+        ],
+        [
+          "Upper bounds for Heilbronn's triangle problem in higher dimensions",
+          "http://arxiv.org/abs/2211.15715v4"
+        ]
+      ]
+    }
+  }
+}

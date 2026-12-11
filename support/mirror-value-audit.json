@@ -1,0 +1,10 @@
+{
+  "degree": 32,
+  "contact_equations": 11,
+  "root_in_local_box": true,
+  "isolating_interval": [
+    "521165054483/20000000000000",
+    "81432039763/3125000000000"
+  ],
+  "area_polynomial_vanishes": true
+}

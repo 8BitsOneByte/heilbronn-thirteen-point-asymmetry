@@ -1,0 +1,11 @@
+{
+  "p_lo": 600,
+  "p_hi": 900,
+  "fixed": 4,
+  "roles": 6,
+  "strips": 17,
+  "charts": 15708,
+  "nodes": 291240,
+  "open": 0,
+  "max_depth": 14
+}

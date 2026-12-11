@@ -1,0 +1,64 @@
+{
+  "source_sha256": "98efe6b910f85ce954c5795e60068ea7ae206b2bcc69c404c4841f934b072858",
+  "width": 235,
+  "height": 204,
+  "measured_xy": [
+    [
+      97,
+      35
+    ],
+    [
+      135,
+      35
+    ],
+    [
+      83,
+      79
+    ],
+    [
+      149,
+      79
+    ],
+    [
+      91,
+      137
+    ],
+    [
+      142,
+      137
+    ],
+    [
+      25,
+      160
+    ],
+    [
+      207,
+      160
+    ],
+    [
+      116,
+      179
+    ],
+    [
+      22,
+      185
+    ],
+    [
+      210,
+      185
+    ],
+    [
+      75,
+      200
+    ],
+    [
+      157,
+      200
+    ]
+  ],
+  "max_error_px_infinity": 0.9066329635851074,
+  "comparison": "13 of 13 markers within one pixel per coordinate of the certified rational center",
+  "mean_to_nearest_marker_px_infinity": "326/13",
+  "wayback_table": "https://web.archive.org/web/20071021091728/http://stetson.edu:80/~efriedma/heiltri/",
+  "wayback_figure": "https://web.archive.org/web/20100613010619id_/http://www2.stetson.edu/~efriedma/heiltri/ht13c.gif"
+}
